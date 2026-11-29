@@ -51,10 +51,10 @@ Interactive map showing sales by country.
 - Sales are concentrated in five major countries.
 
 ## Dashboard Preview
-https://github.com/Isl4/Excel_Financial_Sales_Dashboard/blob/main/Screenshot%202026-11-29%20111437.png
-https://github.com/Isl4/Excel_Financial_Sales_Dashboard/blob/main/Screenshot%202026-11-29%20111517.png
-https://github.com/Isl4/Excel_Financial_Sales_Dashboard/blob/main/Screenshot%202026-11-29%20111904.png
-https://github.com/Isl4/Excel_Financial_Sales_Dashboard/blob/main/Screenshot%202026-11-29%20111653.png
+<img src="https://github.com/Isl4/Excel_Financial_Sales_Dashboard/blob/main/Screenshot%202026-11-29%20111437.png"/>
+<img src="https://github.com/Isl4/Excel_Financial_Sales_Dashboard/blob/main/Screenshot%202026-11-29%20111517.png"/>
+<img src="https://github.com/Isl4/Excel_Financial_Sales_Dashboard/blob/main/Screenshot%202026-11-29%20111904.png"/> 
+<img src="https://github.com/Isl4/Excel_Financial_Sales_Dashboard/blob/main/Screenshot%202026-11-29%20111653.png"/>
   
   
 ## Skills Demonstrated
