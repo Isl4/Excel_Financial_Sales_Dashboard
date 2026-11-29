@@ -54,6 +54,9 @@ Interactive map showing sales by country.
 ## Dashboard Preview
 
 https://github.com/Isl4/Excel_Financial_Sales_Dashboard/blob/main/Screenshot%202026-11-29%20111437.png
+https://github.com/Isl4/Excel_Financial_Sales_Dashboard/blob/main/Screenshot%202026-11-29%20111517.png
+https://github.com/Isl4/Excel_Financial_Sales_Dashboard/blob/main/Screenshot%202026-11-29%20111904.png
+https://github.com/Isl4/Excel_Financial_Sales_Dashboard/blob/main/Screenshot%202026-11-29%20111653.png
   
   
 ## Skills Demonstrated
