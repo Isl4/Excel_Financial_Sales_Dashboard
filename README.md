@@ -1,4 +1,5 @@
 # Financial Sales Dashboard (Excel)
+
 ## Project Overview
 This project analyses the Microsoft Financial Sample dataset using Microsoft Excel.The objective is to identify sales performance, profitability trends, customer segment performance, and the impact of discounts on profitability.
 
@@ -37,11 +38,9 @@ The Enterprise segment generated a loss of approximately $614K while Government 
 Compares profitability efficiency across countries.
 
 ## Discount Impact Analysis
-
 Evaluates how discount bands affect profit margins.
 
 ## Geographic Sales Distribution
-
 Interactive map showing sales by country.
 
 ## Key Insights
@@ -52,7 +51,6 @@ Interactive map showing sales by country.
 - Sales are concentrated in five major countries.
 
 ## Dashboard Preview
-
 https://github.com/Isl4/Excel_Financial_Sales_Dashboard/blob/main/Screenshot%202026-11-29%20111437.png
 https://github.com/Isl4/Excel_Financial_Sales_Dashboard/blob/main/Screenshot%202026-11-29%20111517.png
 https://github.com/Isl4/Excel_Financial_Sales_Dashboard/blob/main/Screenshot%202026-11-29%20111904.png
