@@ -1,4 +1,5 @@
 # Financial Sales Dashboard (Excel)
+
 ## Project Overview
 This project analyses the Microsoft Financial Sample dataset using Microsoft Excel.The objective is to identify sales performance, profitability trends, customer segment performance, and the impact of discounts on profitability.
 
@@ -18,9 +19,9 @@ This project analyses the Microsoft Financial Sample dataset using Microsoft Exc
 ## Key KPIs
 - Total Sales
 - Total Profit
+- Total Cost of goods
 - Units Sold
 - Profit Margin %
-- Total Cost of goods
 
 ### Dashboard Features
 
@@ -57,7 +58,6 @@ https://github.com/Isl4/Excel_Financial_Sales_Dashboard/blob/main/Screenshot%202
   
   
 ## Skills Demonstrated
-- Data Cleaning
 - Data Analysis
 - Dashboard Design
 - Business Intelligence
